@@ -2,18 +2,6 @@
 
 AI Resume Builder is a sophisticated web application that leverages artificial intelligence to help users craft professional resumes. The application features an intuitive interface and robust backend services for secure data management.
 
-## 📌 Index  
-
-- [Tech Stack](#tech-stack)  
-- [Demo](#demo)  
-- [Installation](#installation)  
-  - [Setup with Docker](#setup-with-docker)  
-  - [Setup without Docker](#setup-without-docker)  
-- [Features](#features)  
-- [Contribution](#contribution)  
-- [Developers](#developers)  
-
----
 
 ## Tech Stack
 
@@ -21,15 +9,6 @@ AI Resume Builder is a sophisticated web application that leverages artificial i
 - **Backend:** Node.js, Express.js, Docker  
 - **Database:** MongoDB  
 
-## Demo
-
-🔗 Watch a demonstration on [YouTube](https://youtu.be/IBdpMBvtZhU)  
-
-🌐 Live demo: [AI Resume Builder](https://main--ai-resume-builder-07.netlify.app/)  
-
-![Thumbnail](./Screenshot/Thumbnil.png)
-
----
 ## Installation
 
 To run AI Resume Builder locally, follow these steps:
@@ -210,12 +189,5 @@ git push origin feature-name
 ### 8. Review & Merge  
 
 The maintainers will review your PR. Once approved, it will be merged into the main repository.
-
----
-
-## Developers 👨‍💻👩‍💻
-
-- [@Sahid Raja Ansari](https://www.linkedin.com/in/sahidrajaansari/)
-- [@Shaharyar Alam](https://www.linkedin.com/in/shaharyar-alam-305322208/)
 
 ---
